@@ -6,6 +6,7 @@ Notable changes to Biorrhythms are recorded here.
 
 ### Added
 
+- Added `GET /status`, the shared PERS-Lab status contract.
 - Added the Nginx virtual host and setup instructions for routing `biorrhythms.local` to the local Docker app through Avahi and Nginx.
 - Added a persistent user systemd unit to publish `biorrhythms.local` through Avahi.
 

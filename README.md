@@ -134,6 +134,11 @@ Devuelve un JSON con: ventana de 90 días, scores por ritmo, forecast 7 días, r
 
 ---
 
+### Estado del servicio
+
+`GET /status` (contrato común PERS-Lab) devuelve `OK` o `CRITICAL` según el modelo pueda calcular
+una lectura con fechas sintéticas. No usa datos de nadie.
+
 ## Qué hace la app
 
 ### Cálculo de biorritmos
